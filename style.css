@@ -1,0 +1,271 @@
+/* ============================= */
+/* TABLA DE REQUERIMIENTOS RNF */
+/* ============================= */
+
+.tabla{
+    padding:50px;
+    background:#fffcfc;
+    text-align:center;
+}
+
+.tabla h2{
+    color:#1F5AA6;
+    margin-bottom:15px;
+}
+
+.intro-tabla{
+    color:#444;
+    margin-bottom:30px;
+    font-size:17px;
+}
+
+/* Contenedor de la tabla */
+
+.contenedor-tabla{
+    width:100%;
+    overflow-x:auto;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+/* Tabla */
+
+.tabla table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+/* Encabezado oscuro */
+
+.tabla thead{
+    background:#1F5AA6;
+    color:white;
+}
+
+.tabla th{
+    padding:18px;
+    font-size:16px;
+}
+
+/* Celdas */
+
+.tabla td{
+    padding:16px;
+    border:1px solid #D6E2F0;
+    color:#333;
+    line-height:1.5;
+    text-align:left;
+}
+
+/* Número */
+
+.tabla td:first-child{
+    text-align:center;
+    font-weight:bold;
+    color:#1F5AA6;
+}
+
+/* Nombre del RNF */
+
+.tabla td:nth-child(2){
+    font-weight:bold;
+    color:#1F5AA6;
+}
+
+/* Colores claros alternados */
+
+.tabla tbody tr:nth-child(odd){
+    background:#83b5ee;
+}
+
+.tabla tbody tr:nth-child(even){
+    background:#e67a08;
+}
+
+/* Efecto al pasar el mouse */
+
+.tabla tbody tr{
+    transition:.3s;
+}
+
+.tabla tbody tr:hover{
+    background:#3280da;
+    transform:scale(1.01);
+}
+
+/* Ancho de columnas */
+
+.tabla th:first-child{
+    width:5%;
+}
+
+.tabla th:nth-child(2){
+    width:20%;
+}
+
+.tabla th:nth-child(3){
+    width:35%;
+}
+
+.tabla th:nth-child(4){
+    width:40%;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width:700px){
+
+    .tabla-rnf{
+        padding:30px 15px;
+    }
+
+    .tabla-rnf h2{
+        font-size:24px;
+    }
+
+    .tabla-rnf th,
+    .tabla-rnf td{
+        padding:10px;
+        font-size:13px;
+    }
+
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#F5F5F5;
+}
+
+header{
+    background:#1F5AA6;
+    color:white;
+    text-align:center;
+    padding:40px;
+    animation:entrada 2s;
+}
+
+nav{
+    background:#F28C28;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+nav a:hover{
+    color:#1F5AA6;
+    transform:scale(1.1);
+    
+}
+
+.contenido{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.texto{
+    width:450px;
+}
+
+h2{
+    color:#1F5AA6;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#F28C28;
+    margin-top:15px;
+}
+
+.contenido img{
+    width:350px;
+    border-radius:15px;
+    transition:.5s;
+}
+
+.contenido img:hover{
+    transform:scale(1.08) rotate(3deg);
+}
+
+.tarjetas{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 12px rgba(0,0,0,.2);
+    transition:.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+footer{
+    background:#1F5AA6;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@keyframes entrada{
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.responsive-badge {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999; 
+
+  width: auto !important;
+  height: auto !important;
+  min-width: 150px;
+  padding: 10px 20px;
+
+  background-color: #0f6ead !important;
+  color: rgb(8, 38, 120) !important;
+  border: 1px solid #086dd9;
+  border-radius: 25px;
+  
+  font-family: monospace;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
