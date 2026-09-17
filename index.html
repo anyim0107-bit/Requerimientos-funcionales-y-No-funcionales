@@ -1,293 +1,40 @@
-<!-- 
-CENTRO DE BIOTECNOLOGIA AGROPECUARIA
-FICHA: 3409612 ANALISIS Y DESARROLLO DE SOFTWARE
-INSTRUCTOR: LEONARDO ROJAS
-FECHA: 06-08-2026
-APRENDIZ: ANGIE HASBLEIDY MONTAÑO MORA
--->
-
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Stakeholders y Requerimientos | Construyendo con Sentido</title>
-    <link rel="stylesheet" href="style.css"/>
- </head>
- <body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURSOS DE FORMACION EN PROGAMACION EN ADSO</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!--tarjeta-->
+    <article class="Tarjeta__Tarjeta--avanzado">
+   
+        <!--IMAGEN-->
+        <img class="Tarjeta__imagen" src="images.jpg" alt="cursos">
 
-    <!-- Configuración básica -->
-    <header>
-        <h1>Stakeholders y Requerimientos de Software</h1>
-        <p>Entendiendo a las personas y sus necesidades antes de escribir la primera línea de código.</p>
-    </header>
-
-    <!-- Navegación principal del sitio web -->
-    <nav>
-        <a href="#stakeholder">Stakeholders</a>
-        <a href="#clasificacion">Clasificación</a>
-        <a href="#requerimientos">Requerimientos</a>
-        <a href="#empatia">El Factor Humano</a>
-    </nav>
-
-    <!-- Sección: Tabla de requerimientos No funcionales -->
-    <section class="tabla" id="tabla">
-
-        <h2>Los 11 Requerimientos No Funcionales</h2>
-
-        <p class="intro-tabla">
-            Los requerimientos no funcionales describen las características
-            de calidad y las condiciones que debe cumplir un sistema.
-        </p>
-
-        <!-- Contenedor responsivo de la tabla de requerimientos No funcionales -->
-        <div class="contenedor-tabla">
-            <table>
-                <thead>
-                    <tr>
-                        <th>N°</th>
-                        <th>RFN</th>
-                        <th>¿Qué es?</th>
-                        <th>Ejemplo</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Rendimiento</td>
-                        <td>
-                            Indica qué tan rápido debe responder
-                            y procesar información el sistema.
-                        </td>
-                        <td>
-                            El sistema debe mostrar los resultados
-                            de una búsqueda en menos de 2 segundos.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Seguridad</td>
-                        <td>
-                            Protege la información y evita accesos
-                            no autorizados.
-                        </td>
-                        <td>
-                            El sistema debe solicitar usuario
-                            y contraseña para ingresar.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>Usabilidad</td>
-                        <td>
-                            El sistema debe ser fácil de aprender
-                            y utilizar.
-                        </td>
-                        <td>
-                            Un usuario nuevo debe poder registrar
-                            un producto fácilmente.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>4</td>
-                        <td>Disponibilidad</td>
-                        <td>
-                            Define cuánto tiempo debe estar
-                            disponible el sistema.
-                        </td>
-                        <td>
-                            El sistema debe estar disponible
-                            las 24 horas del día.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>5</td>
-                        <td>Escalabilidad</td>
-                        <td>
-                            Permite que el sistema pueda crecer
-                            sin perder rendimiento.
-                        </td>
-                        <td>
-                            El sistema debe soportar el aumento
-                            de 100 a 1.000 usuarios.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>6</td>
-                        <td>Mantenibilidad</td>
-                        <td>
-                            Facilita corregir errores, actualizar
-                            y modificar el sistema.
-                        </td>
-                        <td>
-                            El código debe estar organizado para
-                            facilitar futuras modificaciones.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>7</td>
-                        <td>Portabilidad</td>
-                        <td>
-                            Permite que el sistema funcione
-                            en diferentes dispositivos o plataformas.
-                        </td>
-                        <td>
-                            La página debe funcionar en computador,
-                            tablet y celular.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>8</td>
-                        <td>Compatibilidad</td>
-                        <td>
-                            Permite que el software funcione
-                            correctamente con otras plataformas.
-                        </td>
-                        <td>
-                            La página debe funcionar en Chrome,
-                            Edge y Firefox.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>9</td>
-                        <td>Confiabilidad</td>
-                        <td>
-                            Garantiza que el sistema funcione
-                            correctamente y de forma estable.
-                        </td>
-                        <td>
-                            El sistema debe guardar los datos
-                            sin perder información.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>10</td>
-                        <td>Restricciones tecnológicas</td>
-                        <td>
-                            Son condiciones relacionadas con las
-                            tecnologías que deben utilizarse.
-                        </td>
-                        <td>
-                            El sistema debe desarrollarse utilizando
-                            HTML, CSS y JavaScript.
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>11</td>
-                        <td>Compatibilidad</td>
-                        <td>
-                            Permite que diferentes sistemas o
-                            componentes puedan intercambiar información.
-                        </td>
-                        <td>
-                            El sistema de inventario debe intercambiar
-                            datos con el sistema de facturación.
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-
-    </section>
-
-    <!-- Sección: Conceptos Básicos de Stakeholder -->
-    <section class="contenido" id="stakeholder">
-        <div class="texto">
-            <h2>¿Qué es un Stakeholder? (Y por qué importan)</h2>
-            <p>
-                En el mundo del software, no programamos para computadoras; programamos para <strong>personas</strong>. Un <em>stakeholder</em> (o parte interesada) es cualquier ser humano, equipo o institución que se verá afectado por lo que construyas, ya sea para bien o para mal. 
+        <!--contenido-->
+        <div class="Tarjeta__contenido">
+            <!--nivel-->
+            <span class="Tarjeta__nivel">
+                Nivel: Avansado
+            </span>
+            <!--titulo-->
+            <h1 class="Tarjeta__titulo">
+                CURSO DE FORMACION EN PROGRAMACION EN ADSO
+            </h1>
+            <!--Descripcion-->
+            <p class="Tarjeta__descripcion">
+                ADSO (Análisis y Desarrollo de Software) del SENA es una carrera
+                 técnica y tecnológica gratuita que capacita para planear,
+                 diseñar, programar y mantener aplicaciones informáticas funcionales.
             </p>
-            <p>
-                Escucharlos no es un trámite: es el secreto para que el software realmente sirva en el día a día y no termine abandonado.
-            </p>
+            <!--boton-->
+            <button class="Tarjeta__boton">
+                Ver curso
+            </button>
         </div>
-        <img src="lider.jpg" alt="Equipo de trabajo colaborando en una oficina"/>
-     </section>
+    </article>
 
-     <!-- Sección: Clasificación de Stakeholder -->
-     <section class="contenido" id="clasificacion">
-        <img src="team-leaders-attending-meeting-in-a-boardroom-and-talking-sense-into-his-employees-trying-to-identify-challenges-or-obstacles-hindering-progress-manager-and-staff-struggling-with-a-project-photo.jpg" alt="Reunión de alineación con clientes y desarrolladores"/>
-
-        <div class="texto">
-            <h2>¿Quién es quién en el proyecto?</h2>
-            <p>Para no perdernos en un mar de opiniones, solemos dividir a las personas involucradas en dos grandes grupos:</p>
-
-            <h3>1. El Equipo de Casa (Stakeholders Internos)</h3>
-            <p>Son los que sudan la camiseta dentro de la organización. Desde los programadores y diseñadores que crean el producto, hasta los líderes que definen el rumbo del negocio y los dueños que financian la idea.</p>
-
-            <h3>2. El Mundo Exterior (Stakeholders Externos)</h3>
-            <p>Son los que usarán o juzgarán el sistema desde fuera. Aquí están tus usuarios finales (los más importantes), los clientes que pagan por la solución, los proveedores tecnológicos y los reguladores que vigilan las leyes (como la privacidad de datos).</p>
-        </div>
-     </section>
-
-     <!-- Sección de Requerimientos unificada con un enfoque más explicativo -->
-     <section class="seccion-intro" id="requerimientos">
-        <h2>Del Deseo al Código: Los Requerimientos</h2>
-        <p>Un requerimiento es la traducción de una necesidad humana en una instrucción clara para el equipo de desarrollo. Se dividen en el <strong>¿Qué?</strong> y el <strong>¿Cómo?</strong>.</p>
-    </section>
-
-    <!-- Sección: Tarjetas informativas de Requerimientos Funcionales y Requerimientos No Funcionales -->
-    <section class="tarjetas">
-        <div class="card" id="rf">
-            <h2>Requerimiento Funcional (RF)</h2>
-            <p class="definicion"><strong>El "¿Qué hace?" del sistema.</strong></p>
-            <p>
-                Son las acciones directas, botones, flujos y tareas que el software debe ejecutar. Si el sistema no lo hace, la aplicación está incompleta.
-            </p>
-            <div class="ejemplo-caja">
-                <h3>Ejemplos de la vida real:</h3>
-                <ul>
-                    <li>"El usuario debe poder recuperar su contraseña mediante un enlace enviado a su correo."</li>
-                    <li>"El sistema debe enviar una notificación push cuando el repartidor esté a menos de 500 metros."</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="card" id="rnf">
-            <h2>Requerimiento No Funcional (RNF)</h2>
-            <p class="definicion"><strong>El "¿Cómo lo hace?" del sistema.</strong></p>
-            <p>
-                No se trata de funciones específicas, sino de la <em>experiencia y calidad</em>. Definen las reglas del juego: seguridad, velocidad, estabilidad y diseño.
-            </p>
-            <div class="ejemplo-caja">
-                <h3>Ejemplos de la vida real:</h3>
-                <ul>
-                    <li>"La pasarela de pagos debe encriptar las tarjetas de crédito bajo la norma PCI-DSS (Seguridad)."</li>
-                    <li>"La pantalla de inicio debe cargar en menos de 2 segundos en conexiones 4G (Rendimiento)."</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-    <!-- Sección: Empatía -->
-    <section class="contenido" id="empatia">
-        <div class="texto-completo">
-            <h2>La Clave del Éxito: La Empatía</h2>
-            <p>
-                Muchos proyectos de software fracasan no por falta de talento técnico, sino por falta de <strong>comunicación y empatía</strong>. Un buen analista de sistemas actúa como un traductor: escucha los miedos, frustraciones y deseos de los stakeholders para transformarlos en requerimientos que el equipo de desarrollo pueda construir con precisión. Al final del día, el mejor software es aquel que le hace la vida más fácil a la gente.
-            </p>
-        </div>
-    </section>
-    <!-- Pie de Página -->
-    <footer>
-        <p>Diseñado con sentido humano | Proyecto Académico 2026</p>
-    </footer>
-    <button id="screen-indicator" class="responsive-badge"></button>
-
-    <script>
-        function actualizarIndicador() {
-            const ancho = window.innerWidth;
-            const badge = document.getElementById('screen-indicator');
-           if (ancho < 662) { badge.textContent = "iPhone (< 662px)"; 
-             } 
-         else if (ancho <= 900) { badge.textContent = "Tablet (<= 900px)";
-
-             }
-         else if (ancho <= 1024) {  badge.textContent = "Desktop (1024px)";
-
-             }
-        }
-        window.addEventListener('DOMContentLoaded', actualizarIndicador);
-        window.addEventListener('resize', actualizarIndicador);
- </script>
- </body>
+</body>
 </html>

@@ -1,0 +1,125 @@
+/* ================================
+   VARIABLES CSS
+================================ */
+
+:root {
+    --color-principal: #e125eb;
+    --color-secundario: #1e293b;
+    --color-fondo: #ffffff;
+    --color-blanco: #060606;
+    --color-nivel: #982c7a;
+
+    --espacio-pequeno: 10px;
+    --espacio-medio: 20px;
+    --espacio-grande: 30px;
+
+    --borde-tarjeta: 12px;
+    --sombra-tarjeta: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ================================
+   ESTILOS GENERALES
+================================ */
+
+body {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    padding: var(--espacio-grande);
+    background-color: var(--color-fondo);
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ================================
+   BLOCK: TARJETA
+================================ */
+
+.Tarjeta {
+    width: 350px;
+    background-color: var(--color-blanco);
+    border-radius: var(--borde-tarjeta);
+    box-shadow: var(--sombra-tarjeta);
+    overflow: hidden;
+}
+
+/* ================================
+   MODIFIER: NIVEL AVANZADO
+================================ */
+
+.Tarjeta__Tarjeta--avanzado {
+    border-top: 6px solid var(--color-principal);
+}
+
+/* ================================
+   ELEMENT: IMAGEN
+================================ */
+
+.Tarjeta__imagen {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ================================
+   ELEMENT: CONTENIDO
+================================ */
+
+.Tarjeta__contenido {
+    padding: var(--espacio-grande);
+}
+
+/* ================================
+   ELEMENT: NIVEL
+================================ */
+
+.Tarjeta__nivel {
+    display: inline-block;
+    padding: var(--espacio-pequeno);
+    background-color: var(--color-nivel);
+    color: var(--color-blanco);
+    border-radius: var(--borde-tarjeta);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ================================
+   ELEMENT: TÍTULO
+================================ */
+
+.Tarjeta__titulo {
+    margin-top: var(--espacio-medio);
+    color: var(--color-secundario);
+    font-size: 25px;
+}
+
+/* ================================
+   ELEMENT: DESCRIPCIÓN
+================================ */
+
+.Tarjeta__descripcion {
+    color: var(--color-secundario);
+    line-height: 1.5;
+    margin-bottom: var(--espacio-grande);
+}
+
+/* ================================
+   ELEMENT: BOTÓN
+================================ */
+
+.Tarjeta__boton {
+    width: 100%;
+    padding: var(--espacio-medio);
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    border: none;
+    border-radius: var(--borde-tarjeta);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
